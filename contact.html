@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Levcom</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Levcom Logo" class="logo">
+        <nav>
+            <a href="index.html" data-en="Home" data-ua="Головна">Home</a>
+            <a href="about.html" data-en="About" data-ua="Про нас">About</a>
+            <a href="services.html" data-en="Services" data-ua="Послуги">Services</a>
+            <a href="contact.html" data-en="Contact" data-ua="Контакти">Contact</a>
+        </nav>
+        <button onclick="switchLang()">EN/UA</button>
+    </header>
+    <main>
+        <h1 data-en="Contact Us" data-ua="Зв'яжіться з нами">Contact Us</h1>
+        <form>
+            <input type="text" placeholder="Name / Ім'я" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message / Повідомлення" required></textarea>
+            <button type="submit" data-en="Send" data-ua="Відправити">Send</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Levcom CNC</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
